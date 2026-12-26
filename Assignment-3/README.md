@@ -4,7 +4,7 @@ Sara Jabeen | FA24-BCS-100
 
 Same reference site as Assignment 2: [Apple Store](https://www.apple.com/shop).
 
-![Reference site screenshot](public/images/image-1.png)
+
 
 ## Run
 
