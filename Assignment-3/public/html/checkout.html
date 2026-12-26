@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNest - Checkout</title>
+    <link rel="stylesheet" href="/css/output.css">
+    <link rel="stylesheet" href="/css/shop.css">
+    <link rel="icon" href="/images/TechNest%20Gradient%20Orbital%20Logo.png">
+    <script src="/js/cart.js" defer></script>
+    <script src="/js/checkout.js" defer></script>
+</head>
+<body class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-50" >
+    <nav class="flex  flex-col  md:flex-row justify-between items-center p-0  bg-cyan-950">
+        <img src="/images/TechNest Gradient Orbital Logo.png"   alt="TechNest Logo" class="w-32 h-auto">
+        <div class="flex flex-wrap justify-center items-center gap-3 md:gap-6">
+           
+            <a href="/" class="text-white hover:underline ">Home</a>
+            <a href="" class="text-white hover:underline">Phones</a>
+            <a href="" class="text-white hover:underline">Ipad</a>
+            <a href="/#products" class="text-white hover:underline">Accessories</a>
+            <a href="/#products" class="text-white hover:underline ">Shop</a>
+            <a href="/html/cart.html" class="cart-button" aria-label="Shopping cart">
+                <svg class="cart-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M2 3h3l2.5 12h12l2.2-9H6.5L6 4H2z"/>
+                    <circle cx="9" cy="20" r="2"/>
+                    <circle cx="18" cy="20" r="2"/>
+                </svg>
+                <span>Cart</span>
+                <span id="cartCount" aria-live="polite">0</span>
+            </a>
+        </div>
+    </nav>
+     </header>
+    <main class="flex-1">
+<section class="shop-panel checkout-panel">
+    <h1>Checkout</h1>
+    <p class="checkout-total">Order total: <strong id="checkoutTotal">Rs. 0</strong></p>
+    <p id="checkoutEmpty" role="status" hidden>Your cart is empty. Add products before checking out.</p>
+    <form id="checkoutForm" novalidate>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="nameError">
+        <p class="field-error" id="nameError" aria-live="polite"></p>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="emailError">
+        <p class="field-error" id="emailError" aria-live="polite"></p>
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="03001234567" required aria-describedby="phoneError">
+        <p class="field-error" id="phoneError" aria-live="polite"></p>
+        <label for="address">Address</label>
+        <textarea id="address" name="address" autocomplete="street-address" rows="3" required aria-describedby="addressError"></textarea>
+        <p class="field-error" id="addressError" aria-live="polite"></p>
+        <button type="submit" class="shop-button" id="placeOrder">Place Order</button>
+        <a href="/html/cart.html" class="secondary-link">Back to Cart</a>
+    </form>
+    <p id="orderMessage" role="status"></p>
+</section>
+    </main>
+<footer class=" bg-cyan-950 text-white p-2"> 
+  <h2  class="text-2xl font-bold">TechNest</h2>
+  
+  <nav  class="flex flex-col md:flex-row justify-between items-center mb-2"> 
+  
+  <p class="text-cyan-200 ">Your everyday tech store</p>
+  <div class="flex flex-col md:flex-row justify-end items-center gap-4"> 
+
+  <a href="/" class="text-white hover:underline">Home</a>
+  <a href="/#products" class="text-white hover:underline">Shop</a>
+  <a href="#" class="text-white hover:underline">Contact</a>
+    </div> 
+    </nav>
+  <p class="text-white  border-t text-center pt-2">&copy; 2026 TechNest. All rights reserved.</p>
+
+  </footer>
+</body>
+</html>
