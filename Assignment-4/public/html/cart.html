@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNest - Cart</title>
+    <link rel="stylesheet" href="/css/output.css">
+    <link rel="stylesheet" href="/css/shop.css">
+    <link rel="icon" href="/images/TechNest%20Gradient%20Orbital%20Logo.png">
+    <script src="/js/cart.js" defer></script>
+    <script src="/js/auth.js" defer></script>
+</head>
+<body class="flex flex-col min-h-screen">
+<header class="sticky top-0 z-50" >
+    <nav class="flex  flex-col  md:flex-row justify-between items-center p-0  bg-cyan-950">
+        <img src="/images/TechNest Gradient Orbital Logo.png"   alt="TechNest Logo" class="w-32 h-auto">
+        <div class="flex flex-wrap justify-center items-center gap-3 md:gap-6">
+           
+            <a href="/" class="text-white hover:underline ">Home</a>
+            <a href="" class="text-white hover:underline">Phones</a>
+            <a href="" class="text-white hover:underline">Ipad</a>
+            <a href="/#products" class="text-white hover:underline">Accessories</a>
+            <a href="/#products" class="text-white hover:underline ">Shop</a>
+            <a id="loginLink" href="/login" class="text-white hover:underline">Login</a>
+            <a id="registerLink" href="/register" class="text-white hover:underline">Register</a>
+            <span id="accountName" class="account-name" hidden></span>
+            <button type="button" id="logoutButton" class="text-white hover:underline" hidden>Logout</button>
+            <a href="/html/cart.html" class="cart-button" aria-label="Shopping cart">
+                <svg class="cart-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M2 3h3l2.5 12h12l2.2-9H6.5L6 4H2z"/>
+                    <circle cx="9" cy="20" r="2"/>
+                    <circle cx="18" cy="20" r="2"/>
+                </svg>
+                <span>Cart</span>
+                <span id="cartCount" aria-live="polite">0</span>
+            </a>
+        </div>
+    </nav>
+     </header>
+    <main class="flex-1">
+<section class="shop-panel">
+    <h1>Your Cart</h1>
+    <div id="cartItems"></div>
+    <div class="cart-summary">
+        <p>Running total: <strong id="cartTotal">Rs. 0</strong></p>
+        <a href="/#products" class="secondary-link">Continue Shopping</a>
+        <a href="/html/checkout.html" id="checkoutLink" class="shop-button">Proceed to Checkout</a>
+    </div>
+</section>
+    </main>
+<footer class=" bg-cyan-950 text-white p-2"> 
+  <h2  class="text-2xl font-bold">TechNest</h2>
+  
+  <nav  class="flex flex-col md:flex-row justify-between items-center mb-2"> 
+  
+  <p class="text-cyan-200 ">Your everyday tech store</p>
+  <div class="flex flex-col md:flex-row justify-end items-center gap-4"> 
+
+  <a href="/" class="text-white hover:underline">Home</a>
+  <a href="/#products" class="text-white hover:underline">Shop</a>
+  <a href="#" class="text-white hover:underline">Contact</a>
+    </div> 
+    </nav>
+  <p class="text-white  border-t text-center pt-2">&copy; 2026 TechNest. All rights reserved.</p>
+
+  </footer>
+</body>
+</html>
